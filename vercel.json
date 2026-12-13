@@ -1,0 +1,13 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/admin/[...path].js": {
+      "maxDuration": 10
+    }
+  },
+  "rewrites": [
+    { "source": "/admin/:path*", "destination": "/" },
+    { "source": "/call/:room", "destination": "/" }
+  ]
+}

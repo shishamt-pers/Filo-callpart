@@ -1,0 +1,29 @@
+{
+  "name": "filo-callpart",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node dev.js",
+    "dev:frontend": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "start:worker": "node worker.js",
+    "check": "node --check worker.js && node --check api/admin/[...path].js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.750.0",
+    "@aws-sdk/s3-request-presigner": "^3.750.0",
+    "dotenv": "^16.4.7",
+    "mongoose": "^9.13.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.7"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  }
+}
